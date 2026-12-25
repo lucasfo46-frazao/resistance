@@ -8,22 +8,26 @@
   <!-- Prévia para WhatsApp -->
   <meta property="og:title" content="🕵️ The Resistance - Visão Secreta">
   <meta property="og:description" content="Entre na sala, informe seu nome e a carta que você tirou para descobrir seus aliados. By - Lucas Frazão">
-  <meta property="og:url" content="https://github.io">
   <meta property="og:type" content="website">
 
-  <!-- Redirecionamento instantâneo (funciona dentro do WhatsApp) -->
-  <meta http-equiv="refresh" content="0; url=https://google.com">
-  <script>
-    window.location.replace("https://google.com");
-  </script>
-
   <style>
-    body { font-family: sans-serif; background: #121212; color: #fff; text-align: center; padding-top: 40px; }
-    a { color: #4fc3f7; font-size: 16px; }
+    body { font-family: sans-serif; background: #121212; color: #fff; text-align: center; padding: 40px 20px; }
+    .btn { display: inline-block; margin-top: 20px; padding: 14px 24px; background: #1565c0; color: #fff; text-decoration: none; border-radius: 8px; font-weight: bold; }
   </style>
 </head>
 <body>
-  <p>Abrindo a sala de The Resistance...</p>
-  <p><a href="https://google.com">Toque aqui se não abrir automaticamente</a></p>
+  <h3>🕵️ THE RESISTANCE</h3>
+  <p>Abrindo a sala...</p>
+  <a id="linkJogo" class="btn" href="#">Entrar na Sala Agora</a>
+
+  <script>
+    var p1 = "https://google.com";
+    var p2 = "AKfycbzENf5XpSA1ZrDWgV502dO3Z7-B3SUpBhAce9LpHwqcYdazj7zz6Rq-gtb1xqYVES_tUA";
+    var p3 = "/exec";
+    var destino = p1 + p2 + p3;
+
+    document.getElementById("linkJogo").href = destino;
+    window.location.replace(destino);
+  </script>
 </body>
 </html>
